@@ -1,0 +1,45 @@
+.kills {
+  background: var(--primarylight);
+  color: var(--primaryPurple);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 20px;
+}
+
+.kills-list {
+  background: var(--primaryPurple);
+  color: var(--primarylight);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  margin-top: 10px;
+}
+
+.kills-item {
+  display: flex;
+  text-align: right;
+  justify-content: stretch;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  border-radius: 30px;
+}
+
+.kills-icon {
+  font-size: 40px;
+  background: var(--primarylight);
+  width: 50px;
+  height: 50px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.workout-item:last-child {
+  border-bottom: none;
+}
+
+.Ingredients-info {
+  flex: 1;
+}

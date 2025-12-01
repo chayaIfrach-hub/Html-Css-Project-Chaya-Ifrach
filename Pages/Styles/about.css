@@ -1,0 +1,32 @@
+main .container {
+  background: var(--secondBlue);
+  text-align: center;
+}
+
+.aboutText {
+  direction: unset;
+  padding: 50px 80px;
+  border-radius: 30px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: var(--primarylight);
+
+  font-family: var(--personal-font-family);
+  font-optical-sizing: var(--personal-font-optical-sizing);
+  font-style: var(--personal-font-style);
+  font-weight: var(--personal-font-weight);
+  font-size: 20px;
+}
+
+.aboutMeImg {
+  filter: brightness(110%);
+  border-radius: 30px;
+}
+
+h2 {
+  margin-top: 50px;
+}
+
+.buttons {
+  opacity: 1;
+  animation: none;
+}

@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Playpen+Sans+Hebrew:wght@100..800&display=swap");
+:root {
+  --primaryBlue: rgb(4, 4, 161);
+  --primaryPurple: rgba(128, 0, 128, 0.766);
+  --primaryThelet: rgb(120, 178, 215);
+  --primarylight: white;
+  --primaryPurplelight: rgba(128, 0, 128, 0.2);
+  --secondBlue: rgb(32, 9, 118);
+
+  /* header colors */
+  --headerLinear: linear-gradient(
+    #000000 0%,
+    var(--primaryBlue) 3%,
+    var(--primaryPurple) 25%,
+    var(--primarylight) 50%,
+    var(--primaryPurple) 75%,
+    var(--primaryBlue) 97%,
+    #000000 100%
+  );
+
+  /* Border colors */
+  --border: rgba(209, 203, 203, 0.803);
+
+  /* personal-font */
+  --personal-font-family: "Playpen Sans Hebrew", cursive;
+  --personal-font-optical-sizing: auto;
+  --personal-font-style: normal;
+  --personal-font-weight: 700;
+}

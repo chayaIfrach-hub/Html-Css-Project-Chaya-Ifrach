@@ -1,0 +1,43 @@
+.contact {
+  text-align: right;
+  min-width: 500px;
+}
+
+.contact h2 {
+  font-size: 28px;
+}
+
+.contact p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  background: var(--primaryPurple);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 5px 10px 15px white;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  width: 90%;
+  padding: 20px;
+  border-radius: 30px;
+  border: 1px solid #c3c1c1;
+  font-size: 16px;
+}
+
+.btnContact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin-top: 20px;
+}

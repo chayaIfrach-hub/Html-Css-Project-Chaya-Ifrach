@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>צור קשר</title>
+    <link rel="stylesheet" href="./Styles/main.css" />
+    <link rel="stylesheet" href="./Styles/general.css" />
+    <link rel="stylesheet" href="./Styles/colors.css" />
+    <link rel="stylesheet" href="./Styles/footer.css" />
+    <link rel="stylesheet" href="./Styles/contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="headerContainer">
+        <div>
+          <a href="../main.html">
+            <img src="./Styles/Images/ChayaStudioLogoSmallNew.jpg" />
+          </a>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="../main.html">בית</a></li>
+            <li><a href="./About.html">אודות</a></li>
+            <li><a href="./Skills.html">היחודיות</a></li>
+            <li><a href="./Services.html">השירותים</a></li>
+            <!-- <li><a href="./Process.html">התהליך</a></li> -->
+            <li>
+              <a href="./Contact.html" class="contactA active">צור קשר</a>
+            </li>
+          </ul>
+        </nav>
+        <!-- <button href="./Pages/Contact.html">ליצירת קשר</button> -->
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="container">
+          <div class="content-right">
+            <div id="contact" class="contact">
+              <h2>טופס ליצירת קשר</h2>
+              <p>כאן מתחילים את הצעד הבא 🎯</p>
+
+              <form class="contact-form">
+                <div class="form-group">
+                  <label for="name">שם מלא</label>
+                  <input
+                    id="name"
+                    type="text"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">אימייל</label>
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">נייד</label>
+                  <input
+                    id="phone"
+                    type="number"
+                    placeholder="Enter your phone"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="message">ההודעה שלך</label>
+                  <textarea
+                    id="message"
+                    placeholder="Enter your message"
+                    required
+                  ></textarea>
+                </div>
+
+                <a
+                  class="btnContact"
+                  onclick="alert('הטופס נשלח בהצלחה')"
+                  href="../main.html"
+                  >שליחה 📩</a
+                >
+              </form>
+            </div>
+          </div>
+          <div class="content-left">
+            <img src="./Styles/Images/contactUs-removebg.png" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <a href="../main.html">
+            <img src="./Styles/Images/ChayaStudioLogoSmallNew.jpg" />
+          </a>
+        </div>
+
+        <div class="footer-links">
+          <a href="../main.html">בית</a>
+          <a href="./About.html">אודות</a>
+          <a href="./Skills.html">היחודיות</a>
+          <a href="./Services.html">השירותים</a>
+          <!-- <a href="./Process.html">התהליך</a> -->
+          <a href="./Contact.html">צור קשר</a>
+        </div>
+        <p dir="ltr" style="font-size: smaller">
+          &#169; 2025 Build By ChayaStudio with 💖 and ☕
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
